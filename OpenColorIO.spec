@@ -7,8 +7,8 @@
 
 Summary:	Enables color transforms and image display across graphics apps
 Name:		OpenColorIO
-Version:	2.5.2
-Release:	4
+Version:	2.6.0
+Release:	1
 Group:		System/Libraries
 License:	BSD
 Url:		https://opencolorio.org/
